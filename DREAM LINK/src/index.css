@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #f472b6 #2d2d2d;
+}
+.custom-scrollbar::-webkit-scrollbar {
+  width: 8px;
+  background: #2d2d2d;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #f472b6;
+  border-radius: 8px;
+}
+
+/* Animations */
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-fade-in {
+  animation: fade-in 0.4s cubic-bezier(0.4,0,0.2,1);
+}
+@keyframes pop-in {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+.animate-pop-in {
+  animation: pop-in 0.2s cubic-bezier(0.4,0,0.2,1);
+}
+
+/* Focus/hover polish */
+input:focus, button:focus {
+  outline: 2px solid #f472b6;
+  outline-offset: 2px;
+}
+button:hover, .rounded-lg:hover {
+  filter: brightness(1.1);
+  transition: filter 0.2s;
+} 
